@@ -1,0 +1,6 @@
+user_name="Alina"
+User_name ="Alishba"
+user="146"
+user_ID=123@gmail.com
+Aina4=muslim
+print(user-name,User name,user,user-ID,Aina4)
